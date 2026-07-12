@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>萬壑松風：藝術修復大富翁</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --bg-paper: #fbf9f3; /* 讓宣紙底色更白、更透亮 */
+            --panel-bg: rgba(255, 255, 255, 0.9); /* 提高透明白面板的亮度與清晰度 */
+            --border-gold: #8d734a;
+            --text-dark: #2c2c2a;
+            --accent-red: #b22222;
+        }
+
+    body {
+        background-color: var(--bg-paper);
+        color: var(--text-dark);
+        font-family: "PingFang TC", "STHeiti", "Microsoft JhengHei", sans-serif;
+        overflow-x: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        position: relative;
+    }
+
+    /* 全螢幕背景大圖層 - 大幅調降透明度至 0.05，使其呈現若隱若現的淡雅印記，絕不壓迫畫面 */
+    body::before {
+        content: "";
+        position: fixed;
